@@ -1,3 +1,4 @@
+-- Addition World  1/5: zero_add
 -- Date: 2026/12/01
 
 theorem zero_add (n : ℕ) : 0 + n = n  := by
