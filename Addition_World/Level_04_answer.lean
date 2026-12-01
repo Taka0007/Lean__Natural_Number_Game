@@ -4,4 +4,7 @@
 
 theorem add_assoc (a b c : ℕ) : a + b + c = a + (b + c)  := by
 
-induction c       -- a + b + c = a + (b + c)
+induction c    -- a + b + c = a + (b + c)
+rw[add_zero]   -- a + b = a + (b + 0)
+rw[add_zero]   -- a + b = a + b
+rfl
